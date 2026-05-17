@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "petconnect-6745c",
+          "appId": "1:217771963105:android:9ad65f117db7a259643da0",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "petconnect-6745c",
+          "configurations": {
+            "android": "1:217771963105:android:9ad65f117db7a259643da0",
+            "ios": "1:217771963105:ios:8d777167acc9b004643da0",
+            "macos": "1:217771963105:ios:8d777167acc9b004643da0",
+            "web": "1:217771963105:web:a81c5ca78424c3c0643da0",
+            "windows": "1:217771963105:web:f3712e82546dc23f643da0"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": ["firebase.json", "**/.*"],
+    "headers": [
+      {
+        "source": "**/*.js",
+        "headers": [{ "key": "Cache-Control", "value": "no-cache" }]
+      },
+      {
+        "source": "**/*.html",
+        "headers": [{ "key": "Cache-Control", "value": "no-cache" }]
+      }
+    ]
+  }
+}
